@@ -1,0 +1,6 @@
+#!/Users/kaleeswaranjayakali/vs-lab1-329/adk_project/app_agent/.venv/bin/python3
+import sys
+from watchdog.watchmedo import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
